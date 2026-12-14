@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GOEvents – Georg organisiert. Deine Schulevents.</title>
+<meta name="description" content="GOEvents ist die Schülerfirma am Georg-Büchner-Gymnasium in Berlin-Lichtenrade und organisiert Schulevents.">
+<meta name="theme-color" content="#333b43">
+<link rel="icon" href="./logo.png">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<header class="nav" id="top">
+  <a class="brand" href="#top" aria-label="GOEvents Startseite"><img src="./logo.png" alt="GOEvents Logo"></a>
+  <button class="burger" id="burger" aria-label="Menü öffnen" aria-expanded="false"><span></span><span></span></button>
+  <nav id="menu">
+    <a href="#events">Events</a><a href="#team">Team</a><a href="#kontakt" class="pill">Kontakt</a>
+  </nav>
+</header>
+
+<main>
+<section class="hero">
+  <div class="ring" aria-hidden="true"></div>
+  <div class="hero-text">
+    <p class="kicker">Schülerfirma am GBG Lichtenrade</p>
+    <h1>Wir bringen Leben ins GBG.</h1>
+    <p class="lead">Wir sind GOEvents: Schülerinnen und Schüler des Georg-Büchner-Gymnasiums in Berlin-Lichtenrade. Wir planen, organisieren und feiern Events für unsere Schule – von der Idee bis zum Abbau.</p>
+    <div class="cta"><a class="btn" href="#events">Kommende Events</a><a class="btn ghost" href="#kontakt">Schreib uns</a></div>
+  </div>
+  <img class="hero-logo" src="./logo.png" alt="GOEvents – Georg organisiert – Deine Schulevents">
+</section>
+
+<section id="events" class="section">
+  <h2>Kommende Events</h2>
+  <p class="sub">Hier steht, was als Nächstes am GBG los ist.</p>
+  <div id="event-list" class="events"></div>
+</section>
+
+<section id="team" class="section dark">
+  <h2>Unser Team</h2>
+  <p class="sub">Sechs Leute, ein Ziel: Events, an die man sich gern erinnert.</p>
+  <div id="team-list" class="team"></div>
+</section>
+
+<section id="kontakt" class="section contact">
+  <h2>Kontakt</h2>
+  <p class="sub">Du hast eine Idee, eine Frage oder willst mitmachen? Schreib uns.</p>
+  <a id="mail-link" class="mail" href="#"></a>
+  <button class="btn" id="copy-btn" type="button">E-Mail-Adresse kopieren</button>
+  <p id="copy-msg" class="toast" role="status" aria-live="polite"></p>
+</section>
+</main>
+
+<footer>
+  <p>© <span id="year"></span> GOEvents – Schülerfirma am Georg-Büchner-Gymnasium, Berlin-Lichtenrade</p>
+  <p><button class="link" data-modal="impressum">Impressum</button><button class="link" data-modal="datenschutz">Datenschutz</button></p>
+</footer>
+
+<dialog id="impressum"><h3>Impressum</h3>
+  <p>[Name der Schule / Schülerfirma]<br>[Straße und Hausnummer]<br>[PLZ] Berlin-Lichtenrade</p>
+  <p>Vertreten durch: [Name Lehrkraft / Geschäftsführung]<br>E-Mail: info@goevents-gbg.de</p>
+  <p>[Hier ergänzen, was rechtlich nötig ist. Lass das am besten von deiner Schulleitung prüfen.]</p>
+  <button class="btn close">Schließen</button></dialog>
+<dialog id="datenschutz"><h3>Datenschutz</h3>
+  <p>Diese Website speichert keine personenbezogenen Daten, setzt keine Cookies und bindet keine externen Dienste ein.</p>
+  <p>[Hier ergänzen: Angaben zum Hosting bei GitHub Pages und zu eurer Kontaktaufnahme per E-Mail. Bitte von der Schulleitung prüfen lassen.]</p>
+  <button class="btn close">Schließen</button></dialog>
+
+<script src="./events.js"></script>
+<script src="./team.js"></script>
+<script src="./app.js"></script>
+</body>
+</html>
