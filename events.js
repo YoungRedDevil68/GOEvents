@@ -35,6 +35,6 @@ const EVENTS = [
     uhrzeit: "08:00 – 15:30 Uhr",
     titel: "Model United Nations",
     ort: "Aula",
-    beschreibung: "In einer simulierten UN-Sitzung wird weltpolitische Themen debattiert. Zuschauer sind erwünscht!"
+    beschreibung: "In einer simulierten UN-Sitzung wird weltpolitische Themen debattiert."
   }
 ];
