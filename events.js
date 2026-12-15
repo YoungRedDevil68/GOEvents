@@ -17,24 +17,24 @@ const SHOW_PAST_EVENTS = true;
 
 const EVENTS = [
   {
-    datum: "2026-12-19",
-    uhrzeit: "14:00 – 18:00 Uhr",
-    titel: "Winterbasar",
-    ort: "Aula & Pausenhof, GBG",
-    beschreibung: "Glühpunsch, Waffeln und selbstgemachte Geschenke. Alle Einnahmen unterstützen Schulprojekte."
+    datum: "2026-12-22",
+    uhrzeit: "09:00 – 13:00 Uhr",
+    titel: "Weihnachtsfest",
+    ort: "Schulgebäude & Aula",
+    beschreibung: "Glühpunsch, Waffeln und selbstgemachte Geschenke."
   },
   {
-    datum: "2027-02-12",
-    uhrzeit: "17:00 – 21:00 Uhr",
-    titel: "Faschingsparty",
-    ort: "Mensa, GBG",
-    beschreibung: "Kostüme, Musik und Spiele für die Klassen 5 bis 8. Das beste Kostüm gewinnt einen Preis."
+    datum: "2026-12-21",
+    uhrzeit: "12:00 – 15:00 Uhr",
+    titel: "Volleyball-Turnier",
+    ort: "Sporthalle",
+    beschreibung: "Volleyball-Spaß mit Schülern und Lehrern."
   },
   {
-    datum: "2027-03-20",
-    uhrzeit: "10:00 – 15:00 Uhr",
-    titel: "Sport- und Spieletag",
-    ort: "Sporthalle, GBG",
-    beschreibung: "Turniere, Mitmachstationen und Verpflegung. Meldet eure Teams bei uns an."
+    datum: "2027-01-15",
+    uhrzeit: "08:00 – 15:30 Uhr",
+    titel: "Model United Nations",
+    ort: "Aula",
+    beschreibung: "In einer simulierten UN-Sitzung wird weltpolitische Themen debattiert. Zuschauer sind erwünscht!"
   }
 ];
