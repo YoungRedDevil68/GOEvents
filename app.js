@@ -1,5 +1,5 @@
 // Einstellung: Firmen-E-Mail-Adresse
-const EMAIL = "info@goevents-gbg.de";
+const EMAIL = "go.events.sf@gmail.com";
 
 const $ = (s) => document.querySelector(s);
 const esc = (t) => String(t ?? "").replace(/[&<>"']/g, (c) => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
