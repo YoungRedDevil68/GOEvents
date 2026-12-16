@@ -1,18 +1,3 @@
-// ============================================================
-//  EVENTS – hier trägst du neue Events ein
-// ============================================================
-//  So fügst du ein Event hinzu:
-//  1. Kopiere einen kompletten Block von { bis },
-//  2. Füge ihn unten vor dem ] ein (hinter dem Komma des letzten Blocks).
-//  3. Ändere die Texte zwischen den Anführungszeichen "...".
-//
-//  datum:  Format JJJJ-MM-TT, zum Beispiel "2027-03-20"
-//  uhrzeit: zum Beispiel "15:00 – 18:00 Uhr"
-//
-//  Die Reihenfolge ist egal, die Seite sortiert automatisch.
-//  Vergangene Events werden grau mit "Vergangen" markiert.
-//  Wenn du sie ganz ausblenden willst, ändere auf: false
-// ============================================================
 const SHOW_PAST_EVENTS = true;
 
 const EVENTS = [
