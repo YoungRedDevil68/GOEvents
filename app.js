@@ -1,4 +1,3 @@
-// Einstellung: Firmen-E-Mail-Adresse
 const EMAIL = "go.events.sf@gmail.com";
 
 const $ = (s) => document.querySelector(s);
